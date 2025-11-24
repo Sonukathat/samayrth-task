@@ -39,7 +39,7 @@ export default function Checkcode() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-[#0f0c29] via-[#302b63] to-[#24243e] flex items-center justify-center p-6">
+    <div className="min-h-screen bg-linear-to-br from-[#0f0c29] via-[#302b63] to-[#24243e] flex items-center justify-center p-6">
       <div className="backdrop-blur-lg bg-white/10 border border-white/20 shadow-2xl rounded-2xl p-8 w-full max-w-3xl">
         
         <h1 className="text-4xl font-extrabold text-center text-white tracking-wider mb-6">
@@ -62,7 +62,7 @@ export default function Checkcode() {
         <button
           onClick={generateFeedback}
           disabled={loading}
-          className="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-blue-500 to-purple-600 shadow-lg text-white text-lg font-semibold hover:scale-105 transition disabled:opacity-50"
+          className="mt-6 w-full py-3 rounded-xl bg-linear-to-r from-blue-500 to-purple-600 shadow-lg text-white text-lg font-semibold hover:scale-105 transition disabled:opacity-50"
         >
           {loading ? "⏳ Analyzing..." : "✨ Generate Feedback"}
         </button>
